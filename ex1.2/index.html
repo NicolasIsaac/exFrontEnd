@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario</title>
+    <!--
+    [ ] 1.2 Formulário de contato. Campos de texto, e-mail, textarea, select, radio e checkbox, cada um com label ligado por for e id, mais required e type="email". Pronto quando: o navegador impede o envio de um formulário vazio sem nenhum JavaScript.
+    -->
+</head>
+
+<body>
+    <form>
+        <header>
+            <h1>Formulário de contato</h1>
+        </header>
+
+        <label for="assunto">Assunto:</label>
+        <select id="assunto" name="assunto" required>
+            <option value="">Selecione...</option>
+            <option value="duvida">Dúvida</option>
+            <option value="sugestao">Sugestão</option>
+            <option value="outro">Outro</option>
+        </select>
+
+        <br>
+
+        <label for="name">Nome:</label>
+        <input type="text" name="name" id="name" required />
+
+        <br />
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" required />
+
+        <br />
+
+        <p>Você já nos conhecia?</p>
+        <input type="radio" id="conhecia-sim" name="conhecia" value="sim">
+        <label for="conhecia-sim">Sim</label>
+
+        <input type="radio" id="conhecia-nao" name="conhecia" value="nao">
+        <label for="conhecia-nao">Não</label>
+        <br />
+
+        <p>Qual rede social você usa:</p>
+        <input type="checkbox" class="social-media" id="instagram"/>
+        <label for="instagram">Instagram</label>
+        <input type="checkbox" class="social-media" id="twitter"/>
+        <label for="twitter">Twitter</label>
+        <input type="checkbox" class="social-media" id="facebook"/>
+        <label for="facebook">Facebook</label>
+
+        <br />
+
+        <label for="text">Como podemos ajudar:</label>
+        <textarea name="text" id="text" required></textarea>
+
+        <br />
+
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+
+</html>
