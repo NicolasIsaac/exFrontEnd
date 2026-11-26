@@ -1,8 +1,23 @@
+body {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
 .box {
+    text-align: center;
     background-color: blueviolet;
     width: 200px;
-    padding: 20px;
+    padding: 10px;
     border: 2px solid black;
-    margin-top: 20px;
+    margin: 20px;
     
+}
+
+.content {
+    box-sizing: content-box;
+}
+
+.border {
+    box-sizing: border-box;
 }
