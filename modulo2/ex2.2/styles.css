@@ -1,0 +1,35 @@
+:root {
+    --cor-principal: #163761;
+    --cor-texto: #1a202c;
+    --cor-texto-header: #dddddd;
+    --cor-fundo: #ebebeb;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    margin: 0;
+    color: var(--cor-texto);
+}
+
+.box {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    width: 65%;
+    background-color: var(--cor-fundo);
+}
+
+h2, h3 {
+    color: var(--cor-principal);
+}
+
+header {
+    background-color: var(--cor-principal);
+    color: var(--cor-texto-header);
+}
+

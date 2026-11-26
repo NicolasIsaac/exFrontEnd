@@ -6,99 +6,109 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Currículo</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
     <!--
     [ ] 2.2 Estilize o currículo do 1.1. Use um arquivo style.css externo, variáveis em :root para as cores, uma fonte do Google Fonts e uma paleta de 3 cores. Pronto quando: o texto tem contraste suficiente (o DevTools mostra a taxa de contraste ao inspecionar a cor) e nenhuma cor está repetida fora das variáveis.
     -->
 </head>
 
 <body>
-    <header>
-        <h1>Nicolas Isaac Pinto de Jesus</h1>
-        <p>Estágio em tecnologia <br> Estudante de Engenharia de Software</p>
-        <p>Juiz de Fora, MG · (32) 98869-1175 · nicolasisaac7@gmail.com </p>
-        <p>
-            <a href="https://www.linkedin.com/in/nicolas-isaac-pinto-de-jesus/">Meu linkedin</a>
-        </p>
-    </header>
 
-    <main>
-
-        <section class="resumo">
-            <h2>Resumo</h2>
+    <div class="box">
+        <header>
+            <h1>Nicolas Isaac Pinto de Jesus</h1>
+            <p>Estágio em tecnologia <br> Estudante de Engenharia de Software</p>
+            <p>Juiz de Fora, MG · (32) 98869-1175 · nicolasisaac7@gmail.com </p>
             <p>
-                Estudante de Engenharia de Software, com conhecimentos em tecnologia e experiência prática no
-                desenvolvimento de
-                sistemas acadêmicos e em projeto de extensão universitária com cliente real. Possuo experiência
-                profissional com
-                atendimento ao cliente, organização, trabalho em equipe e resolução de problemas. Tenho interesse em
-                atuar na área
-                de Tecnologia, contribuindo com meus conhecimentos e desenvolvendo novas habilidades na área.
+                <a href="https://www.linkedin.com/in/nicolas-isaac-pinto-de-jesus/">Meu linkedin</a>
             </p>
-        </section>
+        </header>
 
-        <section class="competencias">
-            <h2>Competências</h2>
-            <p>
-                Programação: Java, Python, SQL, HTML, CSS
-            </p>
-            <p>
-                Sistemas e Desenvolvimento: APIs REST, Spring Boot, POO, autenticação JWT e arquitetura de
-                microsserviços
-            </p>
-            <p>
-                Banco de Dados: MySQL, H2 e modelagem relacional
-            </p>
-            <p>
-                Ferramentas: Git, GitHub, Figma, Swagger/OpenAPI
-            </p>
-            <p>
-                Metodologias: Scrum e Kanban
-            </p>
-            <p>
-                Comportamentais: comunicação, atendimento ao cliente, trabalho em equipe, organização e resolução de
-                problemas
-            </p>
-        </section>
+        <main>
 
-        <section class="experiencia">
-            <h2>Experiência</h2>
-            <h3>Desenvolvedor Back-end — SIBHub</h3>
-            <ul>
-                <li>Desenvolvimento em equipe de sistema web para cliente real.</li>
-                <li>Responsável pela estruturação e modelagem do banco de dados</li>
-                <li> Implementação de regras de negócio da aplicação</li>
-                <li>Desenvolvimento de rotas protegidas por autenticação e controle de acesso por perfil de usuário.
-                </li>
-                <li> Organização das atividades e entregas em ciclos de desenvolvimento</li>
-            </ul>
-        </section>
+            <section class="resumo">
+                <h2>Resumo</h2>
+                <p>
+                    Estudante de Engenharia de Software, com conhecimentos em tecnologia e experiência prática no
+                    desenvolvimento de
+                    sistemas acadêmicos e em projeto de extensão universitária com cliente real. Possuo experiência
+                    profissional com
+                    atendimento ao cliente, organização, trabalho em equipe e resolução de problemas. Tenho interesse em
+                    atuar na área
+                    de Tecnologia, contribuindo com meus conhecimentos e desenvolvendo novas habilidades na área.
+                </p>
+            </section>
 
-        <section class="projetos">
-            <h2>Projetos</h2>
-            <h3>EquipaLab — Sistema de Gestão de Empréstimo de Equipamentos Acadêmicos</h3>
-            <ul>
-                <li>Desenvolvimento de sistema para gestão de equipamentos acadêmicos utilizando arquitetura de
-                    microsserviços.</li>
-                <li>Responsável pelos serviços de equipamentos e relatórios.</li>
-                <li> Modelagem de dados e implementação de regras de negócio</li>
-                <li> Modelagem de dados e implementação de regras de negócio</li>
-                <li>Documentação das APIs utilizando Swagger/OpenAPI.</li>
-            </ul>
+            <section class="competencias">
+                <h2>Competências</h2>
+                <ul>
+                    <li>
+                        Programação: Java, Python, SQL, HTML, CSS
+                    </li>
+                    <li>
+                        Sistemas e Desenvolvimento: APIs REST, Spring Boot, POO, autenticação JWT e arquitetura de
+                        microsserviços
+                    </li>
+                    <li>
+                        Banco de Dados: MySQL, H2 e modelagem relacional
+                    </li>
+                    <li>
+                        Ferramentas: Git, GitHub, Figma, Swagger/OpenAPI
+                    </li>
+                    <li>
+                        Metodologias: Scrum e Kanban
+                    </li>
+                    <li>
+                        Comportamentais: comunicação, atendimento ao cliente, trabalho em equipe, organização e
+                        resolução de
+                        problemas
+                    </li>
+                </ul>
+            </section>
 
-            <h3>Sistema de Gestão de Biblioteca</h3>
-            <ul>
-                <li>Desenvolvimento de aplicação desktop para gerenciamento de acervo.</li>
-                <li>Implementação de funcionalidades de cadastro, consulta, edição e exclusão de livros.</li>
-                <li> Estruturação dos dados e desenvolvimento do fluxo de utilização do sistema.</li>
-            </ul>
-        </section>
+            <section class="experiencia">
+                <h2>Experiência</h2>
+                <h3>Desenvolvedor Back-end — SIBHub</h3>
+                <ul>
+                    <li>Desenvolvimento em equipe de sistema web para cliente real.</li>
+                    <li>Responsável pela estruturação e modelagem do banco de dados</li>
+                    <li> Implementação de regras de negócio da aplicação</li>
+                    <li>Desenvolvimento de rotas protegidas por autenticação e controle de acesso por perfil de usuário.
+                    </li>
+                    <li> Organização das atividades e entregas em ciclos de desenvolvimento</li>
+                </ul>
+            </section>
+
+            <section class="projetos">
+                <h2>Projetos</h2>
+                <h3>EquipaLab — Sistema de Gestão de Empréstimo de Equipamentos Acadêmicos</h3>
+                <ul>
+                    <li>Desenvolvimento de sistema para gestão de equipamentos acadêmicos utilizando arquitetura de
+                        microsserviços.</li>
+                    <li>Responsável pelos serviços de equipamentos e relatórios.</li>
+                    <li> Modelagem de dados e implementação de regras de negócio</li>
+                    <li>Documentação das APIs utilizando Swagger/OpenAPI.</li>
+                </ul>
+
+                <h3>Sistema de Gestão de Biblioteca</h3>
+                <ul>
+                    <li>Desenvolvimento de aplicação desktop para gerenciamento de acervo.</li>
+                    <li>Implementação de funcionalidades de cadastro, consulta, edição e exclusão de livros.</li>
+                    <li> Estruturação dos dados e desenvolvimento do fluxo de utilização do sistema.</li>
+                </ul>
+            </section>
 
 
-    </main>
+        </main>
 
-    <footer>
-        <p>Ultima atualização: 10/11/2026</p>
-    </footer>
+        <footer>
+            <p>Última atualização: 26/11/2026</p>
+        </footer>
+    </div>
 </body>
 
 </html>
