@@ -13,7 +13,7 @@ body {
     font-family: "Inter", sans-serif;
     margin: 0;
     color: var(--cor-texto);
-    background-color: #1a202c;
+    background-color: var(--cor-texto);
 }
 
 .box {
@@ -29,10 +29,14 @@ h2, h3 {
     color: var(--cor-principal);
 }
 
-header, a, footer {
+header, footer {
     background-color: var(--cor-principal);
     color: var(--cor-texto-header);
     padding: 20px;
+}
+
+a {
+    color: var(--cor-texto-header);
 }
 
 main {
