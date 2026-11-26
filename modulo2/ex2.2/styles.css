@@ -16,6 +16,8 @@ body {
 }
 
 .box {
+    max-width: 1000px;
+    margin: 0 auto;
     display: grid;
     justify-content: center;
     align-items: center;
@@ -28,8 +30,14 @@ h2, h3 {
     color: var(--cor-principal);
 }
 
-header {
+header, a {
     background-color: var(--cor-principal);
     color: var(--cor-texto-header);
+    padding: 20px;
 }
+
+main {
+    padding: 20px;
+}
+
 
