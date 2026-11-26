@@ -20,8 +20,6 @@ body {
     max-width: 1000px;
     margin: 50px auto;
     display: grid;
-    justify-content: center;
-    align-items: center;
     background-color: var(--cor-fundo);
 }
 
