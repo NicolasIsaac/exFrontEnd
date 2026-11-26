@@ -1,0 +1,49 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img,
+picture,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    line-height: 1.5;
+    padding: 20px;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    width: 100%;
+    background-color: antiquewhite;
+}
+
+.logo {
+    margin-right: auto;
+}
+
+h1 {
+    display: flex;
+}
+
+.nav-link {
+    margin-left: auto;
+}
+
+img {
+    height: 120px;
+    border: 2px solid;
+    border-radius: 100%;
+    border-color: aliceblue;
+}
