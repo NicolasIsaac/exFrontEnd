@@ -38,7 +38,6 @@ body {
 
 .logo {
     flex: 1;
-    justify-content: flex-start;
 }
 
 .nav-links {
@@ -48,7 +47,6 @@ body {
 
 }
 
-.nav-link,
 a {
     padding: 3px;
     color: black;
@@ -63,15 +61,11 @@ img {
 
 main {
     background-color: var(--main-background-color);
-    height: 750px;
+    min-height: 750px;
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 20px;
-}
-
-section {
-    background-color: var(--card-color);
 }
 
 .card {
