@@ -18,7 +18,7 @@ picture,
 svg {
     display: block;
     max-width: 100%;
-}                           
+}
 
 body {
     font-family: Arial, Helvetica, sans-serif;
@@ -43,12 +43,13 @@ body {
 
 .nav-links {
     flex: 1;
-    display: flex;  
+    display: flex;
     justify-content: flex-end;
-    
+
 }
 
-.nav-link, a {
+.nav-link,
+a {
     padding: 3px;
     color: black;
 }
@@ -62,16 +63,23 @@ img {
 
 main {
     background-color: var(--main-background-color);
-    height: 600px;
+    height: 750px;
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
     align-items: center;
+    gap: 20px;
 }
 
 section {
-    max-width: 300px;
-    height: 500px;
     background-color: var(--card-color);
+}
+
+.card {
+    min-height: 700px;
+    max-width: 300px;
+    background-color: var(--card-color);
+    color: aliceblue;
+    padding: 25px;
 }
 
 footer {
