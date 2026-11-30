@@ -34,7 +34,6 @@ header {
 }
 
 .copy {
-    flex: 1;
     margin-left: auto;
 }
 
@@ -43,7 +42,7 @@ header {
     align-items: center;
     justify-content: center;
     padding: 5px;
-    border: 2px  black;
+    border: 2px solid transparent;
     border-radius: 50px;
     width: 105px;
     height: 45px;
@@ -52,6 +51,7 @@ header {
 .botao-header:hover {
     border: 2px solid black;
     border-radius: 50px;
+    transition: 0.9s;
 }
 
 main {
@@ -64,18 +64,40 @@ main {
 }
 
 .card {
-    background-color: bisque;
     height: 700px;
     width: 100%;
     border: 2px solid rgb(211, 211, 211);
     border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 16px;
+    font-size: 28px;
+}
+
+.btn-card-preto, .btn-card-branco {
+    width: 120px;
+    height: 40px;
+    font-weight: bold;
+    background-color: transparent;
+    color: black;
+    border: 2px solid black;
+}
+
+.btn-card-branco {
+    color: white;
+    border: 2px solid white;
 }
 
 .branco {background-color: #EEE8DF;}
 
 .bege {background-color: #D8A38C;}
 
-.vermelho {background-color: #B6363F;}
+.vermelho, .vinho, .roxo {
+    background-color: #B6363F;
+    color: white;
+}
 
 .vinho {background-color: #87294D;}
 
