@@ -22,6 +22,8 @@ body {
     font-weight: 800;
 }
 
+/*HEADER*/
+
 header {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -51,8 +53,14 @@ header {
 .botao-header:hover {
     border: 2px solid black;
     border-radius: 50px;
-    transition: 0.9s;
+    transition: 0.3s;
 }
+
+.pallet {
+    border-color: black;
+}
+
+/*MAIN*/
 
 main {
     display: grid;
@@ -95,9 +103,10 @@ main {
 .bege {background-color: #D8A38C;}
 
 .vermelho, .vinho, .roxo {
-    background-color: #B6363F;
     color: white;
 }
+
+.vermelho {background-color: #B6363F;}
 
 .vinho {background-color: #87294D;}
 
