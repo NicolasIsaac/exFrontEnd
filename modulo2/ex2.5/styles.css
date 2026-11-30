@@ -41,12 +41,16 @@ main {
     padding: 20px;
 }
 
-@media (min-width: 360px) {
+@media (min-width: 768px) {
+    .box {
+        margin: 50px auto;
+    }
 
-}
-
-@media (max-width: 1280) {
-    
+    .competencias ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
 }
 
 
