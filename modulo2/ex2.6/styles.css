@@ -1,0 +1,82 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img,
+picture,
+svg,
+video {
+    display: block;
+    max-width: 100%;
+}
+
+body {
+    min-height: 100vh;
+    line-height: 1.5;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+header {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 40px;
+}
+
+.box-central {
+    display: flex;
+    justify-content: center;
+}
+
+.copy {
+    flex: 1;
+    margin-left: auto;
+}
+
+.botao-header, button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    border: 2px  black;
+    border-radius: 50px;
+    width: 105px;
+    height: 45px;
+}
+
+.botao-header:hover {
+    border: 2px solid black;
+    border-radius: 50px;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+    padding: 0 40px;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.card {
+    background-color: bisque;
+    height: 700px;
+    width: 100%;
+    border: 2px solid rgb(211, 211, 211);
+    border-radius: 10px;
+}
+
+.branco {background-color: #EEE8DF;}
+
+.bege {background-color: #D8A38C;}
+
+.vermelho {background-color: #B6363F;}
+
+.vinho {background-color: #87294D;}
+
+.roxo {background-color: #551B45;}
