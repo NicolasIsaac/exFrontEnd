@@ -51,9 +51,14 @@ header {
 }
 
 .botao-header:hover {
+    background-color: rgb(238, 240, 240);
     border: 2px solid black;
     border-radius: 50px;
     transition: 0.3s;
+}
+
+.copy {
+    text-align: center;
 }
 
 .pallet {
@@ -111,3 +116,58 @@ main {
 .vinho {background-color: #87294D;}
 
 .roxo {background-color: #551B45;}
+
+/*FOOTER*/
+
+footer {
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50p;
+}
+
+.botao-footer {
+    height: 50px;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    align-content: flex-end;
+    padding: 7px;
+}
+
+.botao-footer:hover {
+    background-color: rgb(238, 240, 240);
+    border: 2px solid black;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.analogous {
+    border: 2px solid black;
+    border-radius: 15px;
+}
+
+.box-btn-footer {
+    display: flex;
+    gap: 16px;
+}
+
+.p-footer {
+    text-align: center;
+    align-self: center;
+    color: rgb(161, 161, 161);
+}
+
+.btn-generate {
+    width: 200px;
+    background-color: black;
+    color: white;
+    margin-left: auto;
+    gap: 9px;
+}
+
+.box-btn-generate {
+    font-size: 11px;
+    border: 2px solid white;
+    border-radius: 5px;
+    padding: 3px;
+}
