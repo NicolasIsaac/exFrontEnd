@@ -1,23 +1,36 @@
 
-let text = `O desenvolvimento de software exige prática. A prática melhora o desenvolvimento de software. Programar exige dedicação, e a dedicação melhora a prática. O desenvolvimento exige paciência.`;
+let text = `O desenvolvimento de software exige prática. A prática melhora o desenvolvimento de software. Programar exige dedicação, e a dedicação melhora a prática. O desenvolvimento exige paciência`;
 
 
-let wordsArray = [];
-let newWord = ["", 1];
+function wordsCount(text) {
+    let words = {};
+    let newWord = "";
 
-for (let i = 0; i < text.length; i++) {
-    if (text[i] != " " && text[i] != "," && text[i] != ".") {
-        newWord[0][0] += text[i];
-    }
-    else {
+    function addWord() {
         if (newWord != "") {
-            newWord = newWord[0][0].toLowerCase();
-            wordsArray.push(newWord);
-            console.log(newWord);
-            newWord = ["", 1];
+            newWord = newWord.toLowerCase();
+            if (!(newWord in words)) {
+                words[newWord] = 1;
+            } else {
+                words[newWord] += 1;
+            }
+            newWord = "";
         }
     }
+
+    for (let i = 0; i < text.length; i++) {
+        if (/[a-zA-ZÀ-ÿ]/.test(text[i])) {
+            newWord += text[i];
+        }
+        else {
+
+            addWord();
+        }
+    }
+
+    addWord();
+    return words;
 }
 
-console.log(wordsArray)
 
+console.log(words);

@@ -61,29 +61,40 @@ console.log("Is palindrome: " + isPalindrome(word3));
 console.log("=".repeat(50));
 console.log("Function 3");
 
-let text = `O desenvolvimento de software exige prática.
+let example = `O desenvolvimento de software exige prática.
 A prática melhora o desenvolvimento de software.
 Programar exige dedicação, e a dedicação melhora a prática.
 O desenvolvimento exige paciência.`;
 
-
-
 function wordsCount(text) {
-    let wordsArray = [];
+    let words = {};
     let newWord = "";
 
+    function addWord() {
+        if (newWord != "") {
+            newWord = newWord.toLowerCase();
+            if (!(newWord in words)) {
+                words[newWord] = 1;
+            } else {
+                words[newWord] += 1;
+            }
+            newWord = "";
+        }
+    }
+
     for (let i = 0; i < text.length; i++) {
-        if (text[i] != " " && text[i] != "," && text[i] != ".") {
+        if (/[a-zA-ZÀ-ÿ]/.test(text[i])) {
             newWord += text[i];
         }
         else {
-            if (newWord != "") {
-                newWord = newWord.toLowerCase();
-                wordsArray.push(newWord);
-                console.log(newWord);
-                newWord = "";
-            }
+
+            addWord();
         }
     }
+
+    addWord();
+    return words;
 }
+
+console.log(wordsCount(example));
 
