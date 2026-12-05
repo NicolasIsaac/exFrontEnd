@@ -11,7 +11,6 @@ function minMaxMedia(array) {
     if (array.length > 0) {
         MinMaxMedia["min"] = Math.min(...array);
         MinMaxMedia['max'] = Math.max(...array);
-        let media;
 
         let sum = 0;
         for (let i = 0; i < array.length; i++) {
@@ -23,7 +22,7 @@ function minMaxMedia(array) {
         return MinMaxMedia;
 
     } else {
-        return "This array is empty";
+        return null;
     }
 
 }
@@ -64,6 +63,10 @@ A prática melhora o desenvolvimento de software.
 Programar exige dedicação, e a dedicação melhora a prática.
 O desenvolvimento exige paciência.`;
 
+let example2 = "Casa, casa! CASA?"
+
+let example3 = "oi!"
+
 function wordsCount(text) {
     let words = {};
     let newWord = "";
@@ -95,4 +98,5 @@ function wordsCount(text) {
 }
 
 console.log(wordsCount(example));
-
+console.log(wordsCount(example2));
+console.log(wordsCount(example3));
