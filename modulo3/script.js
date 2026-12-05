@@ -6,9 +6,11 @@ let arrayNumbers3 = [1, 2, 3, 4, 5, 6, 7];
 
 function minMaxMedia(array) {
 
+    let MinMaxMedia = {};
+
     if (array.length > 0) {
-        let min = Math.min(...array);
-        let max = Math.max(...array);
+        MinMaxMedia["min"] = Math.min(...array);
+        MinMaxMedia['max'] = Math.max(...array);
         let media;
 
         let sum = 0;
@@ -16,9 +18,9 @@ function minMaxMedia(array) {
             sum += array[i];
         }
 
-        media = sum / array.length;
+        MinMaxMedia["media"] = sum / array.length;
 
-        return `min = ${min}; max = ${max}; media = ${media}`;
+        return MinMaxMedia;
 
     } else {
         return "This array is empty";
@@ -41,15 +43,11 @@ function isPalindrome(palavra) {
 
     let inverso = "";
 
-    for (i = palavra.length - 1; i > -1; i--) {
+    for (let i = palavra.length - 1; i > -1; i--) {
         inverso += palavra[i];
     }
 
-    if (inverso == palavra) {
-        return true;
-    } else {
-        return false;
-    }
+    return inverso === palavra;
 
 }
 
