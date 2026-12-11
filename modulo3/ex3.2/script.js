@@ -22,7 +22,7 @@ let somaTotal = produtos.reduce(function (soma, produto) {
     return soma + produto.preco;
 }, 0)
 
-console.log(somaTotal);
+console.log(somaTotal.toFixed(2));
 console.log("=".repeat(50))
 
 console.log("Map:")
@@ -32,3 +32,17 @@ let nomesMaiusculos = produtos.map(function (produto) {
 });
 
 console.log(nomesMaiusculos);
+
+console.log("=".repeat(50))
+
+const porCategoria = produtos.reduce((grupos, produto) => {
+    // 1. se grupos[produto.categoria] ainda não existe, crie como lista vazia []
+    if (!(produto.categoria in grupos)) {
+        grupos[produto.categoria] = [];
+    }
+    // 2. adicione o produto nessa lista
+    grupos[produto.categoria].push(produto);
+    return grupos;
+}, {});
+
+console.log(porCategoria);
